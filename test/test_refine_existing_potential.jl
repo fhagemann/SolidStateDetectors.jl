@@ -32,7 +32,7 @@ end
     axr = SolidStateDetectors.DiscreteAxis(
         0.0, 0.01, :left, :right, :L, :R, collect(range(0.0, stop=0.01, length=10)))              # r: 0 → 10 mm
     axφ = SolidStateDetectors.DiscreteAxis(
-        0.0, 2.094, :left, :right, :L, :R, collect(range(0.0, stop=2.094, length=6)))             # φ: 0 → 120° in radians
+        0.0, 2.094, :periodic, :periodic, :L, :R, collect(range(0.0, stop=2.094, length=6)))      # φ: 0 → 120° in radians
     axz = SolidStateDetectors.DiscreteAxis(
         -0.0005, 0.0005, :left, :right, :L, :R, collect(range(-0.0005, stop=0.0005, length=20)))  # z: -500 µm → 500 µm
     
@@ -43,7 +43,7 @@ end
     axr_large = SolidStateDetectors.DiscreteAxis(
         0.0, 0.1, :left, :right, :L, :R, collect(range(0.0, stop=0.1, length=10)))                # r: 0 → 100 mm
     axφ_large = SolidStateDetectors.DiscreteAxis(  
-        0.0, 2.094, :left, :right, :L, :R, collect( range(0.0, stop=2.094, length=6)))            # φ: 0 → 120° in radians
+        0.0, 2.094, :periodic, :periodic, :L, :R, collect( range(0.0, stop=2.094, length=6)))     # φ: 0 → 120° in radians
     axz_large = SolidStateDetectors.DiscreteAxis(  
         0.0, 0.1, :left, :right, :L, :R, collect(range(0.0, stop=0.1, length=10)))                # z: 0 → 100 mm
     
